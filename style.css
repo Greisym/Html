@@ -1,0 +1,582 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #bad1c1;
+    font-family: 'Oswald',sans-serif; 
+    margin: 0; 
+    padding: 0;
+}
+/* Estilizacion de menus*/
+.l1{
+    background-color: #1a873e;
+    width: 100%;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 1.4%;
+    height: 60px;
+}
+
+.l2{
+    background-color: #3b3e3c;
+    width: 100%; 
+    padding: 0.5%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.l1 ul,
+.l2 ul{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+
+}
+.l1 ul li ,
+.l2 ul li {
+    list-style: none;
+}
+.l1 a{
+    color: white;
+    padding-left: 5px;
+    line-height: 20px;
+    border-left: 1px white solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.l2 a{
+    color: white;
+}
+ nav ul li a{
+   text-decoration: none;
+   display: inline-block;
+   margin-left: 15px;
+}
+
+.menu-principal li a {
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.menu-principal li a:hover {
+  color: #1a873e;
+  border-bottom: 2px solid #1a873e;
+}
+
+#logo{
+    width: 100px;
+   
+}
+.titulo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    padding-left: 12px;
+    line-height: 20px;
+    border-left: 4px solid white;
+}
+/* Video */
+.videos-container iframe{
+    width: 100%;
+}
+
+.titulo span{
+    display: block;
+    font-size: 24px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+section > div {
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    color: rgb(14, 13, 13);
+}
+
+i {
+    color: white;
+}
+/*Redes sociales*/
+.redes{
+    display: flex;
+    margin-left: auto;
+    gap: 12px;
+    padding: 20px;
+}
+.redes i{
+    font-size:  30px;
+}
+.redes a {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.redes i:hover {
+  color: #317749;
+  transform: scale(1.2);
+}
+.logos{
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+}
+.logos img{
+   height: 30px;
+   margin-top: -15px;
+   width: auto;
+   object-fit: contain;
+   align-items: center;
+}
+/*Seccion de partidos*/
+.partidos{
+    background-color: #0b2f13; 
+    padding: 30px;
+    border-radius: 12px;
+    color: #fff;
+    max-width: 800px;
+    margin: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.partidos h1{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #adebad; 
+    letter-spacing: 1px;
+}
+
+.fecha{
+    font-weight: bold;
+    font-size: 20px;
+    margin: 20px 0 15px;
+    text-align: center;
+    color: #f9f9f9;
+}
+
+.partido{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    background-color: #0f3d1b; 
+    border-radius: 8px;
+}
+
+.equipo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.equipo img{
+    width: 50px;
+    height: 50px;
+}
+
+.equipo p{
+    margin: 0;
+    font-size: 18px;
+    color: #fff;
+}
+
+.versus{
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000; 
+}
+
+
+@media screen and (max-width: 600px){
+    .partido{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .versus{
+        margin: 0;
+    }
+}
+
+/*Carrusel de la tienda*/
+.carrusel_tienda{
+   display: flex;
+   gap: 20px;
+   overflow-x: auto;
+   scroll-snap-type: x mandatory; 
+   padding: 20px;
+   scrollbar-width: none;
+}
+.carrusel_tienda::-webkit-scrollbar{
+   display: none;
+}
+.s2 h1{
+    text-align: center;
+}
+.item{
+    min-width: 100px;
+    background: #53976a;
+    border-radius: 8px;
+    padding: 20px;
+    scroll-snap-align: start;
+    flex-shrink: 0;
+    box-shadow:  0 4px 14px rgba(0,0,0,0.4);
+}
+.item img{
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    display: block;
+    border-radius: 6px;
+}
+.boton_tienda{
+    display: block;
+    width: 200px;
+    margin: 15px auto;
+    background-color: #1a873e;
+    padding: 12px 0;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    cursor: pointer;
+    
+}
+.boton_tienda a{
+    text-decoration: none; 
+    color: white;
+    
+}
+.tienda{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+.contenedor{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+.contenedor img{
+    width: 100%;
+    max-width: 200px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    height: auto;
+}
+
+.contenedor h2{
+    color: #101311;
+   margin-bottom: 10px;
+   font-size: 20px;
+}
+.contenedor ul {
+    list-style: none;
+    padding: 0;
+}
+.contenedor ul li {
+    background-color: #1a873e;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.contenedor ul li :hover{
+    background-color: #14662b;
+}
+/*Anuncio*/
+.anuncios{
+    min-height: 100px;
+    background-color: white;
+    padding: 10px;
+    margin: 20px auto;
+    height: 400px;
+    border-radius: 10px;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.4);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.anuncios img{
+    width: 100%;
+    padding: 20px;
+    height: 300px;
+    border-radius: 10px;
+    
+    border-radius: 8px;
+}
+.anuncios p{
+    color: black;
+}
+
+.boton_anuncio {
+    display: block;
+    width: 90%;
+    max-width: 300px;
+    margin: 15px auto;
+    background-color: #1a873e;
+    padding: 12px 0;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+.boton_anuncio a{
+    text-decoration: none;
+    color: white;
+}
+
+#carouselExampleAutoplaying .carousel-item img{
+    height: 400px !important; 
+    object-fit: cover !important;
+}
+
+.producto{
+   display: flex;
+   justify-content: center;
+   background-color: #7bdb9b;
+   align-items: center;
+   width: 100%;
+   min-height: 100px;
+   padding: 20px;
+   border-radius: 0;
+}
+.producto h1{
+    color: white;
+}
+#boleteria p{
+    text-align: center;
+    font-size: 20px;
+}
+#boleteria img{
+  display: block;
+  margin: 20px auto;
+  height: 300px;
+  max-width: 100%;
+  border-radius: 8px;
+    
+}
+/*Sedes*/
+.sedes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0 auto;
+
+}
+.sedes img{
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+/*Boleteria*/
+.boton_boleteria{
+    display: block;
+    width: 90%;
+    max-width: 300px;
+    margin: 15px auto;
+    background-color: #1a873e;
+    padding: 12px 0;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+.boton_boleteria a{
+    text-decoration: none;
+    color: white;
+}
+button.boton{
+    border: none;
+    outline: none;
+    display: block;
+    width: 90%;
+    max-width: 300px;
+    margin: 15px auto;
+    background-color: #1a873e;
+    padding: 12px 0;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+.mt-4{
+    text-align: center;
+    color:rgb(44, 87, 72);
+}
+label{
+    color: rgb(44, 87, 72);
+}
+/*Pie de pagina*/
+.footer{
+    position: relative;
+    background-image:url(img/footer.jpg);
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    color: white;
+}
+
+.footer .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(40, 87, 29, 0.5);
+    z-index: 1;
+}
+
+.footer article{
+    position: relative;
+    z-index: 2;
+}
+
+.footer .siguenos i{
+    font-size: 30px;
+    margin: 0 10px;
+}
+.footer h1{
+   color: white;
+   text-align: center;
+   position: relative;
+   z-index: 2;
+}
+
+@media (max-width: 600px){
+    .l1 ul, .l2 ul{
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    #logo{
+        width: 70px;
+    }
+
+}
+
+body, h1, h2, h3, h4, h5, h6, p, a, li, span, div, input, button {
+    font-family: 'Oswald', sans-serif !important;
+}
+
+@media (max-width: 1100px){
+    .producto{
+        flex-direction: column;
+    }
+}
+@media (max-width: 900px){
+    .partido{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    .versus{
+        font-size: 22px;
+    }
+    .equipo img{
+        width: 45px;
+    }
+}
+
+@media (max-width: 768px){
+    .l2{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #carouselExampleAutoplaying .carousel-item img{
+        height: 230px !important;
+    }
+
+    .item{
+        min-width: 180px;
+    }
+
+    .anuncios{
+        height: auto;
+        padding: 10px;
+    }
+    .anuncios img{
+        height: auto;
+        padding: 10px;
+    }
+
+    .footer{
+        height: 280px;
+    }
+}
+
+@media (max-width: 500px){
+
+    .l1, .l2{
+        padding: 10px;
+    }
+
+    .titulo span{
+        font-size: 18px;
+    }
+
+    .partidos{
+        padding: 20px;
+    }
+
+    .fecha{
+        font-size: 20px;
+    }
+
+    .item{
+        min-width: 140px;
+    }
+
+    #carouselExampleAutoplaying .carousel-item img{
+        height: 180px !important;
+    }
+
+    .footer{
+        height: 220px;
+    }
+}
